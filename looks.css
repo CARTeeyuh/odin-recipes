@@ -1,4 +1,4 @@
-.cooked {
-    max-width: 200px;
-    max-height: 200px;
+[class="finished"] {
+    width: 200px;
+    height: 200px;
 }
